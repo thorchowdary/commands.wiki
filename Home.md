@@ -26,6 +26,10 @@
       * It allows you to copy directories and their entire directory trees.
       * By including the "-r" option, you enable the recursive mode of the command, which means that not only the specified directory is copied but also    all of its subdirectories and their contents
 
+load averages in the uptime command output
+When you run the "uptime" command in a terminal, the output typically includes the load average of the system. The load average is a measurement of the average number of processes that are either in a running state or waiting for CPU time over a specific period of time. The output usually looks something like this:
+11:25:57 up 1 day, 2:36, 3 users, load average: 0.45, 0.67, 0.92
+
 
 
 
