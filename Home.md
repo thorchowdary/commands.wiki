@@ -30,7 +30,53 @@ load averages in the uptime command output
 When you run the "uptime" command in a terminal, the output typically includes the load average of the system. The load average is a measurement of the average number of processes that are either in a running state or waiting for CPU time over a specific period of time. The output usually looks something like this:
 11:25:57 up 1 day, 2:36, 3 users, load average: 0.45, 0.67, 0.92
 
+Hyperface:
+---------------
+What is the use of /proc in Linux?
+It contains useful information about the processes that are currently running, it is regarded as a control and information center for the kernel.
 
+List Users on Linux:
+In order to list users on Linux, you have to execute the “cat” command on the “/etc/passwd” file
 
+/home in linux:
+In Linux, the /home folder is the default location where user home directories are stored. Each user on the system has a separate home directory within the /home folder, and it is usually named after the username. For example, if the username is "john," their home directory will be /home/john.
+1. User-specific files
+2. Personal documents
+3. Downloads: 
+4. Desktop:
+etc..
+
+diff between git merge and rebase.?
+
+HTTP methods
+
+what are the different file systems in linux.
+
+  tmpfs:
+    ->  tmpfs is a temporary file system stored in RAM.
+    -> /tmp
+  NTFS (New Technology File System):
+  Linux includes NTFS support to allow read and write access to NTFS-formatted drives.
+etc...
+
+lsblock used for:
+It provides an overview of the block devices present on your system, along with their mount points.
+lsblk is a command-line utility used in Linux to list information about block devices. Block devices are storage devices that work with data in fixed-size blocks, and examples include hard drives, solid-state drives (SSDs), USB drives, and memory cards.
+output:
+NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda      8:0    0  100G  0 disk
+├─sda1   8:1    0  200M  0 part /boot/efi
+├─sda2   8:2    0 32.8G  0 part /
+└─sda3   8:3    0 67.1G  0 part /home
+sdb      8:16   0  500G  0 disk
+└─sdb1   8:17   0  500G  0 part /mnt/data
+sr0     11:0    1 1024M  0 rom
+
+du (disk usage): du -h
+df (disk free): df -h
+
+Swap memory:
+------------
+Swap memory, also known as swap space or swap area, is a portion of the hard disk that is used by the operating system to extend the available physical RAM (Random Access Memory) when the system's memory is fully utilized. Swap memory acts as a backup memory space and helps prevent out-of-memory errors when the physical RAM is insufficient to handle all the running processes and applications.
 
 
