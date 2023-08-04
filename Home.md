@@ -14,7 +14,7 @@
    **to kill zombie process:**
    * using the command "**kill PID**" where PID is the process ID of the zombie's process
 7. when you restart your server the files in **\tmp** will get removed so don't store them there store/install in /opt because the name itself suggests tmp stands for **temporary**
-8. you go to know the **CPU utilization is high** where do you check which one is using more CPU
+8. you go to know the **CPU utilization is high** where do you check which one is using more CPU--using the **top** command you can see the process utilizing cpu
 10. what is **iNode**:
     * a data structure that keeps track of all the files and directories within a Linux or UNIX-based filesystem.
 11. sticky session in load balancer and its disadvantages
